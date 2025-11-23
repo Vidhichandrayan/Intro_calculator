@@ -1,0 +1,9 @@
+criterion_name,weight,score,feedback,details
+Salutation Level,5,4,Good salutation.,{}
+Key word Presence,30,8,"1 must, 2 good","{'must': 1, 'good': 2}"
+Flow,5,3,Flow needs improvement.,{}
+Speech rate(words/minute),10,4,WPM=48,{'wpm': 48}
+Grammar errors count,10,8,Grammar proxy=0.333,{'proxy': 0.3333333333333333}
+Vocabulary richness (MTLD/TTR),10,10,TTR=1.000,{'ttr': 1.0}
+Filler Word Rate,15,15,0.00% filler,{'rate': 0.0}
+Sentiment/positivity,15,6,compound=0.000,{'compound': 0.0}

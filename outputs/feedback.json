@@ -1,0 +1,17 @@
+[
+  {
+    "criterion_name": "Salutation Level",
+    "short_feedback": "Inadequate",
+    "suggestion": "Start with a formal greeting such as 'Hello, my name is Rahul' to establish a professional tone."
+  },
+  {
+    "criterion_name": "Key word Presence",
+    "short_feedback": "Inadequate",
+    "suggestion": "Include key words related to the topic, such as 'computer science' or 'programming', to provide context and relevance."
+  },
+  {
+    "criterion_name": "Flow",
+    "short_feedback": "Poor",
+    "suggestion": "Organize thoughts in a logical order, such as introducing yourself, stating your interest, and providing relevant details, to create a coherent and engaging introduction."
+  }
+]

@@ -1,0 +1,9 @@
+criterion_name,weight,score,feedback,details
+Salutation Level,5.0,2.0,Normal salutation.,{}
+Key word Presence,30.0,14.0,Found 3 must-have and 1 good-to-have keywords.,"{'must_found': 3, 'good_found': 1, 'matched': ['school', 'class', 'family', 'fun fact']}"
+Flow,5.0,5.0,Order followed (good flow).,{}
+Speech rate(words/minute),10.0,2.0,"WPM ~ 997.5, band points 2/10",{'wpm': 997.5}
+Grammar errors count,10.0,10.0,"Grammar proxy score 1.000, band points 10/10","{'error_proxy': 0.0, 'gram_score': 1.0}"
+Vocabulary richness (MTLD/TTR),10.0,6.0,"TTR=0.647, band pts 6/10",{'ttr': 0.647}
+Filler Word Rate,15.0,15.0,"Filler count 1, rate 0.75%",{'filler_rate_percent': 0.75}
+Sentiment/positivity,15.0,15.0,"VADER compound 0.980, band pts 15/15",{'compound': 0.98}

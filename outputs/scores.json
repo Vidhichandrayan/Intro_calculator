@@ -1,0 +1,84 @@
+{
+    "overall_score": 69.0,
+    "word_count": 133,
+    "timestamp_utc": "2025-11-22T20:53:46.735336",
+    "per_criterion": [
+        {
+            "criterion_name": "Salutation Level",
+            "weight": 5.0,
+            "score": 2.0,
+            "feedback": "Normal salutation.",
+            "details": {}
+        },
+        {
+            "criterion_name": "Key word Presence",
+            "weight": 30.0,
+            "score": 14.0,
+            "feedback": "Found 3 must-have and 1 good-to-have keywords.",
+            "details": {
+                "must_found": 3,
+                "good_found": 1,
+                "matched": [
+                    "school",
+                    "class",
+                    "family",
+                    "fun fact"
+                ]
+            }
+        },
+        {
+            "criterion_name": "Flow",
+            "weight": 5.0,
+            "score": 5.0,
+            "feedback": "Order followed (good flow).",
+            "details": {}
+        },
+        {
+            "criterion_name": "Speech rate(words/minute)",
+            "weight": 10.0,
+            "score": 2.0,
+            "feedback": "WPM ~ 997.5, band points 2/10",
+            "details": {
+                "wpm": 997.5
+            }
+        },
+        {
+            "criterion_name": "Grammar errors count",
+            "weight": 10.0,
+            "score": 10.0,
+            "feedback": "Grammar proxy score 1.000, band points 10/10",
+            "details": {
+                "error_proxy": 0.0,
+                "gram_score": 1.0
+            }
+        },
+        {
+            "criterion_name": "Vocabulary richness (MTLD/TTR)",
+            "weight": 10.0,
+            "score": 6.0,
+            "feedback": "TTR=0.647, band pts 6/10",
+            "details": {
+                "ttr": 0.647
+            }
+        },
+        {
+            "criterion_name": "Filler Word Rate",
+            "weight": 15.0,
+            "score": 15.0,
+            "feedback": "Filler count 1, rate 0.75%",
+            "details": {
+                "filler_rate_percent": 0.75
+            }
+        },
+        {
+            "criterion_name": "Sentiment/positivity",
+            "weight": 15.0,
+            "score": 15.0,
+            "feedback": "VADER compound 0.980, band pts 15/15",
+            "details": {
+                "compound": 0.98
+            }
+        }
+    ],
+    "transcript": "Hello everyone, myself Muskan, studying in class 8th B section from Christ Public School. \nI am 13 years old. I live with my family. There are 3 people in my family, me, my mother and my father.\nOne special thing about my family is that they are very kind hearted to everyone and soft spoken. One thing I really enjoy is play, playing cricket and taking wickets.\nA fun fact about me is that I see in mirror and talk by myself. One thing people don't know about me is that I once stole a toy from one of my cousin.\n My favorite subject is science because it is very interesting. Through science I can explore the whole world and make the discoveries and improve the lives of others. \nThank you for listening."
+}
